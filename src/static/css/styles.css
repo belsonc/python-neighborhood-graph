@@ -1,0 +1,163 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #f5f5f5;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+#cy {
+    flex: 1;
+    background: #fff;
+}
+
+.sidebar {
+    width: 280px;
+    background: #2c3e50;
+    color: #ecf0f1;
+    padding: 20px;
+    overflow-y: auto;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar h1 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+}
+
+#info-panel {
+    margin-bottom: 20px;
+    background: #34495e;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+#info-panel p {
+    font-size: 13px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+#info-panel h4 {
+    font-size: 16px;
+    color: #3498db;
+    margin-bottom: 10px;
+    word-break: break-word;
+}
+
+#info-panel ul {
+    list-style: none;
+    margin-left: 10px;
+    font-size: 12px;
+}
+
+#info-panel li {
+    padding: 4px 0;
+    color: #bdc3c7;
+}
+
+.legend {
+    margin-bottom: 20px;
+    background: #34495e;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.legend h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #555;
+    padding-bottom: 8px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 12px;
+}
+
+.color-box {
+    width: 20px;
+    height: 20px;
+    border-radius: 3px;
+    margin-right: 10px;
+    border: 1px solid #555;
+}
+
+.color-box.distance-0 {
+    background-color: #e74c3c;
+}
+
+.color-box.distance-1 {
+    background-color: #27ae60;
+}
+
+.color-box.distance-2 {
+    background-color: #f39c12;
+}
+
+.color-box.distance-3 {
+    background-color: #3498db;
+}
+
+.color-box.distance-dimmed {
+    background-color: #bdc3c7;
+    opacity: 0.3;
+}
+
+#reset-btn {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+#reset-btn:hover {
+    background: #2980b9;
+}
+
+#reset-btn:active {
+    transform: scale(0.98);
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #34495e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #7f8c8d;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #95a5a6;
+}
+
+#node-tooltip {
+    transition: opacity 0.15s ease;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    pointer-events: auto;
+}

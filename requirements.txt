@@ -1,0 +1,5 @@
+Flask
+networkx
+matplotlib
+flask-cors
+jsonschema

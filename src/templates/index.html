@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neighborhood Graph Explorer</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.28.1/cytoscape.min.js"></script>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}" />
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <h1>Graph Explorer</h1>
+
+      <div class="upload-section">
+        <h3>Load Graph</h3>
+        <input type="file" id="file-input" accept=".json,.csv" multiple />
+        <small style="color: #bdc3c7; display: block; margin-bottom: 8px;">
+          Select elements.csv and connections.csv (or a single JSON file)
+        </small>
+        <button id="upload-btn">Load Files</button>
+        <div id="upload-status"></div>
+      </div>
+
+      <div id="info-panel">
+        <p>Click a node to highlight its neighborhood</p>
+        <div id="selected-info"></div>
+      </div>
+
+      <div class="legend">
+        <h3>Distance Legend</h3>
+        <div class="legend-item">
+          <span class="color-box distance-0"></span> Selected Node
+        </div>
+        <div class="legend-item">
+          <span class="color-box distance-1"></span> 1 Hop Away
+        </div>
+        <div class="legend-item">
+          <span class="color-box distance-2"></span> 2 Hops Away
+        </div>
+        <div class="legend-item">
+          <span class="color-box distance-3"></span> 3 Hops Away
+        </div>
+        <div class="legend-item">
+          <span class="color-box distance-dimmed"></span> Unrelated
+        </div>
+      </div>
+
+      <button id="reset-btn">Reset View</button>
+    </div>
+
+    <div id="cy"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

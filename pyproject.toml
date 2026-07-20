@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "python-neighborhood-graph"
+version = "0.1.0"
+description = "A project that generates a neighborhood graph with interactive highlighting."
+authors = ["Your Name <youremail@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+flask = "^2.0"
+flask-cors = "^3.0"
+networkx = "^2.5"
+matplotlib = "^3.4"
+numpy = "^1.21"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
